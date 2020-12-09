@@ -1,2 +1,2 @@
-Welcome to the app_6_Zuul wiki!
-1. Zuul app(https://github.com/yaminhassan/app_6_Zuul)
+### Course work assessment part B
+1. [App07: Zule Game](https://github.com/yaminhassan/app_6_Zuul)
